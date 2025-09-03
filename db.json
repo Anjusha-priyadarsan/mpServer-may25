@@ -1,0 +1,58 @@
+{
+  "allVideos": [
+    {
+      "id": "960e",
+      "caption": "su from so",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSljhwTkDr_JEJiC4YD_6VDD-Zc1PgosPFczw&s",
+      "youtubeUrl": "https://www.youtube.com/embed/RldAVzPGMuA"
+    },
+    {
+      "id": "ee35",
+      "caption": "Avesham",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5DPdfeuBM8O4bCRd57Lzh-JhVBqAcIdUxZw&s",
+      "youtubeUrl": "https://www.youtube.com/embed/tOM-nWPcR4U"
+    },
+    {
+      "id": "959b",
+      "caption": "Lucifer",
+      "imageUrl": "https://filmyspace.in/wp-content/uploads/2024/01/Lucifer-Thumb.jpg",
+      "youtubeUrl": "https://www.youtube.com/embed/HxghNgeC-NE"
+    },
+    {
+      "id": "73fd",
+      "caption": "Loka",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwoBkUwq7bkzzms3yrXKnyZr-cqBYQ3v248Q&s",
+      "youtubeUrl": "https://www.youtube.com/embed/u1Pz6OVZ5js"
+    },
+    {
+      "id": "9b32",
+      "caption": "Salar",
+      "imageUrl": "https://m.media-amazon.com/images/M/MV5BNTU0ZjYxOWItOWViMC00YWVlLWJlMGUtZjc1YWU0NTlhY2ZhXkEyXkFqcGc@._V1_.jpg",
+      "youtubeUrl": "https://www.youtube.com/embed/M-yqIcuVNe8"
+    },
+    {
+      "id": "7e47",
+      "caption": "joseph",
+      "imageUrl": "https://m.media-amazon.com/images/M/MV5BYmM2ZjhmMDktOWE5OC00MDRlLTk3OTctZmRmNmIxMDQzZTIzXkEyXkFqcGc@._V1_.jpg",
+      "youtubeUrl": "https://www.youtube.com/embed/dgXWJ1ds-cA"
+    }
+  ],
+  "category": [
+    {
+      "id": "4002",
+      "name": "Films",
+      "videos": []
+    },
+    {
+      "id": "f48d",
+      "name": "Songs",
+      "videos": []
+    },
+    {
+      "id": "8872",
+      "name": "tutorials",
+      "videos": []
+    }
+  ],
+  "History": []
+}

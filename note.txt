@@ -1,0 +1,7 @@
+JSON-SERVER
+--------------
+1.create a folder to hold json file
+2.create package.json file using the command 'npm init -y'
+3.create a json file.
+4.install json-server using 'npm i json-sever'
+5.run json file using the command 'npx json-server file_name
